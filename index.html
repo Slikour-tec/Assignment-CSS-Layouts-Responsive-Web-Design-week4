@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Advanced Responsive Layout with Flexbox & Grid</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <h1>My Responsive Website</h1>
+      <!-- Hamburger toggle for mobile nav -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation menu">
+        <span></span>
+      </label>
+    </div>
+  </header>
+
+  <nav class="site-nav" role="navigation" aria-label="Main navigation">
+    <ul class="nav-list">
+      <li><a href="#" tabindex="0">Home</a></li>
+      <li><a href="#" tabindex="0">About</a></li>
+      <li><a href="#" tabindex="0">Services</a></li>
+      <li><a href="#" tabindex="0">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="site-main" role="main">
+    <section class="content-area">
+      <h2>Welcome to Our Site</h2>
+      <p>This is the main content area, featuring advanced layout techniques and responsive design.</p>
+      <div class="cards">
+        <article class="card" tabindex="0">
+          <h3>Card One</h3>
+          <img
+            src="https://via.placeholder.com/400x200"
+            srcset="https://via.placeholder.com/800x400 2x"
+            alt="Sample image for card one"
+            loading="lazy"
+          />
+          <p>Flexbox and CSS Grid combined inside cards for a structured layout.</p>
+          <button class="card-btn">Learn More</button>
+        </article>
+        <article class="card" tabindex="0">
+          <h3>Card Two</h3>
+          <img
+            src="https://via.placeholder.com/400x200"
+            srcset="https://via.placeholder.com/800x400 2x"
+            alt="Sample image for card two"
+            loading="lazy"
+          />
+          <p>Responsive cards adjust gracefully at all screen sizes.</p>
+          <button class="card-btn">Learn More</button>
+        </article>
+        <article class="card" tabindex="0">
+          <h3>Card Three</h3>
+          <img
+            src="https://via.placeholder.com/400x200"
+            srcset="https://via.placeholder.com/800x400 2x"
+            alt="Sample image for card three"
+            loading="lazy"
+          />
+          <p>Accessible, semantic, and easy to maintain layout.</p>
+          <button class="card-btn">Learn More</button>
+        </article>
+      </div>
+    </section>
+
+    <aside class="sidebar" aria-label="Sidebar with extra links">
+      <h2>Sidebar</h2>
+      <p>Additional information and quick links.</p>
+      <ul>
+        <li><a href="#" tabindex="0">Extra Link 1</a></li>
+        <li><a href="#" tabindex="0">Extra Link 2</a></li>
+        <li><a href="#" tabindex="0">Extra Link 3</a></li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <p>© 2025 My Responsive Website. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
